@@ -1,0 +1,6 @@
+/.vscode
+/blink.py
+/game.py
+/main.hex
+/micropython.hex
+/temperature.py
